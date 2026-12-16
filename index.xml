@@ -6,65 +6,65 @@
       <description>Last 10 notes on The Omnomnomicon</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>logs</title>
-    <link>https://omnomnomicon.arkavian.house/brewing/logs/</link>
-    <guid>https://omnomnomicon.arkavian.house/brewing/logs/</guid>
+    <title>pastries</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/baking/pastries/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/baking/pastries/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
   </item><item>
-    <title>brewing</title>
-    <link>https://omnomnomicon.arkavian.house/brewing/</link>
-    <guid>https://omnomnomicon.arkavian.house/brewing/</guid>
+    <title>desserts</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/cooking/desserts/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/cooking/desserts/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
+  </item><item>
+    <title>cooking</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/cooking/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/cooking/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
+  </item><item>
+    <title>dips-and-spreads</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/cooking/dips-and-spreads/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/cooking/dips-and-spreads/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
+  </item><item>
+    <title>one-pot-meals</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/cooking/one-pot-meals/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/cooking/one-pot-meals/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
+  </item><item>
+    <title>preserving</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/cooking/preserving/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/cooking/preserving/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
+  </item><item>
+    <title>reference</title>
+    <link>https://omnomnomicon.arkavian.house/food/recipes/cooking/reference/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/recipes/cooking/reference/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
   </item><item>
     <title>research</title>
-    <link>https://omnomnomicon.arkavian.house/brewing/research/</link>
-    <guid>https://omnomnomicon.arkavian.house/brewing/research/</guid>
+    <link>https://omnomnomicon.arkavian.house/food/research/</link>
+    <guid>https://omnomnomicon.arkavian.house/food/research/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
   </item><item>
-    <title>soapmaking</title>
-    <link>https://omnomnomicon.arkavian.house/crafts/apothecary/soapmaking/</link>
-    <guid>https://omnomnomicon.arkavian.house/crafts/apothecary/soapmaking/</guid>
+    <title>health</title>
+    <link>https://omnomnomicon.arkavian.house/health/</link>
+    <guid>https://omnomnomicon.arkavian.house/health/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
   </item><item>
-    <title>apothecary</title>
-    <link>https://omnomnomicon.arkavian.house/crafts/apothecary/</link>
-    <guid>https://omnomnomicon.arkavian.house/crafts/apothecary/</guid>
+    <title>research</title>
+    <link>https://omnomnomicon.arkavian.house/tech/research/</link>
+    <guid>https://omnomnomicon.arkavian.house/tech/research/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
-  </item><item>
-    <title>crafts</title>
-    <link>https://omnomnomicon.arkavian.house/crafts/</link>
-    <guid>https://omnomnomicon.arkavian.house/crafts/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
-  </item><item>
-    <title>garments</title>
-    <link>https://omnomnomicon.arkavian.house/crafts/sewing/garments/</link>
-    <guid>https://omnomnomicon.arkavian.house/crafts/sewing/garments/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
-  </item><item>
-    <title>sewing</title>
-    <link>https://omnomnomicon.arkavian.house/crafts/sewing/</link>
-    <guid>https://omnomnomicon.arkavian.house/crafts/sewing/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
-  </item><item>
-    <title>experiments</title>
-    <link>https://omnomnomicon.arkavian.house/food/experiments/</link>
-    <guid>https://omnomnomicon.arkavian.house/food/experiments/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
-  </item><item>
-    <title>food</title>
-    <link>https://omnomnomicon.arkavian.house/food/</link>
-    <guid>https://omnomnomicon.arkavian.house/food/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:47:16 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 20:39:54 GMT</pubDate>
   </item>
     </channel>
   </rss>
