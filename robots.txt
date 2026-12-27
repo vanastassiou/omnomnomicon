@@ -210,6 +210,9 @@ User-agent: YiBot
 User-agent: YiyanBot
 User-agent: YouBot
 User-agent: ZanistaBot
+User-agent: ClarityBot
+User-agent: Scout
+User-agent: SunriseTranscriptionReach
 Disallow: /
 
 User-agent: *
